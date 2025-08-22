@@ -1,0 +1,38 @@
+{
+  "Discos SSD": [
+    { "nombre": "Kingston A400", "imagen": "imagenes/modelos/ssd_kingston.jpg", "precio": 12800 },
+    { "nombre": "Samsung EVO 860", "imagen": "imagenes/modelos/ssd_samsung.jpg", "precio": 13600 }
+  ],
+  "Memorias RAM": [
+    { "nombre": "Corsair Vengeance", "imagen": "imagenes/modelos/ram_corsair.jpg", "precio": 2500 },
+    { "nombre": "HyperX Fury", "imagen": "imagenes/modelos/ram_hyperix.jpg", "precio": 2000 }
+  ],
+  "Placas Madre": [
+    { "nombre": "ASUS Prime", "imagen": "imagenes/modelos/mother_asus.jpg", "precio": 30000 },
+    { "nombre": "MSI B450", "imagen": "imagenes/modelos/mother_msi.jpg", "precio": 34500 }
+  ],
+  "Placas de Video": [
+    { "nombre": "NVIDIA RTX 3060", "imagen": "imagenes/modelos/gpu_rtx3060.jpg", "precio": 108900 },
+    { "nombre": "AMD RX 6600", "imagen": "imagenes/modelos/gpu_rx6600.jpg", "precio": 117300 }
+  ],
+  "Gabinetes": [
+    { "nombre": "NZXT H510", "imagen": "imagenes/modelos/gabinete_nzxt.jpg", "precio": 4500 },
+    { "nombre": "Cooler Master MB511", "imagen": "imagenes/modelos/gabinete_cm.jpg", "precio": 5000 }
+  ],
+  "Laptops": [
+    { "nombre": "Dell Inspiron", "imagen": "imagenes/modelos/laptop_dell.jpg", "precio": 171750 },
+    { "nombre": "HP Pavilion", "imagen": "imagenes/modelos/laptop_hp.jpg", "precio": 172300 }
+  ],
+  "Monitores": [
+    { "nombre": "LG UltraGear", "imagen": "imagenes/modelos/monitor_lg.jpg", "precio": 25000 },
+    { "nombre": "Samsung Odyssey", "imagen": "imagenes/modelos/monitor_samsung.jpg", "precio": 22200 }
+  ],
+  "Teclados": [
+    { "nombre": "Logitech G213", "imagen": "imagenes/modelos/teclado_logitech.jpg", "precio": 8400 },
+    { "nombre": "Razer Cynosa", "imagen": "imagenes/modelos/teclado_razer.jpg", "precio": 10000 }
+  ],
+  "Mouses": [
+    { "nombre": "Logitech G203", "imagen": "imagenes/modelos/mouse_logitech.jpg", "precio": 3500 },
+    { "nombre": "Razer DeathAdder", "imagen": "imagenes/modelos/mouse_razer.jpg", "precio": 6500 }
+  ]
+}

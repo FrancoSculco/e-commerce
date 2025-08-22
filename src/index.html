@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio de computación</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabeza">
+    <div class="logo">
+      <img src="imagenes/miLogo.svg" alt="Logo">
+    </div>
+
+    <button class="carrito">
+      🛒
+    </button>
+  </header>
+
+  <section class="hero">
+    <h1 class="titulo">Venta de Artículos Informáticos</h1>
+
+    <p class="descripcion">
+      La mejor tienda para averiguar sobre los componentes de la mejor calidad para tu computadora. Lo último en tecnología y los precios más competitivos del mercado.
+    </p>
+
+    <div class="cta">
+      <a href="#registrate">REGISTRATE PARA RECIBIR OFERTAS</a>
+    </div>
+  </section>
+
+  <section class="marcas">
+    <img src="./imagenes/marcas/intelLogo.png" class="marca" alt="Marca 1">
+
+    <img src="./imagenes/marcas/AMDLogoSI.jpg" class="marca" alt="Marca 2">
+
+    <img src="./imagenes/marcas/nvidiaLogo.png" class="marca" alt="Marca 3">
+  </section>
+
+  <section class="seccionProductos">
+    <h2>Productos</h2>
+
+    <div class="productos">
+      <article class="producto">
+        <img src="./imagenes/productos/discosSSD.jpg" alt="">
+        <p>Discos SSD</p>
+      </article>
+
+      <article class="producto">
+        <img src="./imagenes/productos/memoriaRam.jpg" alt="">
+        <p>Memorias RAM</p>
+      </article>
+
+      <article class="producto">
+        <img src="./imagenes/productos/motherboard.jpg" alt=""> 
+        <p>Placas Madre</p> 
+      </article>
+    
+      <article class="producto">
+        <img src="./imagenes/productos/placasDeVideo.jpg" alt="">
+        <p>Placas de Video</p>
+      </article>
+    
+      <article class="producto">
+        <img src="./imagenes/productos/gabinetes.jpg" alt="">
+        <p>Gabinetes</p>
+      </article>
+    
+      <article class="producto">
+        <img src="./imagenes/productos/laptop.jpg" alt="">
+        <p>Laptops</p>
+      </article>
+    
+      <article class="producto">
+        <img src="./imagenes/productos/monitores.jpg" alt="">
+        <p>Monitores</p>
+      </article>
+    
+      <article class="producto">
+        <img src="./imagenes/productos/teclados.jpg" alt="">
+        <p>Teclados</p>
+      </article>
+
+      <article class="producto">
+        <img src="./imagenes/productos/mouse.jpg" alt="">
+        <p>Mouses</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="registro" id="registrate">
+    <div class="formulario">
+      <h2>Registo</h2>
+
+      <form method="post" action="/" class="forms">
+        <label>
+          Nombre
+          <input type="text" id="inputNombre">
+        </label>
+        <span class="error"></span>
+
+        <label>
+          Email
+          <input type="email" id="inputEmail">
+        </label>
+        <span class="error"></span>
+
+        <label>
+          Contraseña
+          <input type="password" id="inputContraseña">
+        </label>
+        <span class="error"></span>
+
+        <label>
+          Número de Teléfono
+          <input type="number" id="inputNumero">
+        </label>
+        <span class="error"></span>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    </div>
+  </section>
+
+  <footer class="pies">
+    <p>© 2025 Franco Sculco. Todos los derechos reservados.</p>
+  </footer>
+
+  <dialog id="modal" class="modal" closedBy="any">
+    <div class="dialogBordes"></div>
+
+    <div class="modelosContainer"></div>
+
+    <form method="dialog">
+      <button>Cerrar</button>
+    </form>
+
+    <div class="dialogBordes"></div>
+  </dialog>
+
+  <dialog class="carritoContainer" closedBy="any">
+    <div class="dialogBordes"></div>
+
+    <div class="productosEnCarrito"></div>
+
+    <div class="total"></div>
+
+    <div class="dialogBordes"></div>
+  </dialog>
+
+  <script src="codigo.js"></script>
+</body>
+</html>
